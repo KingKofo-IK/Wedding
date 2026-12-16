@@ -438,6 +438,19 @@ const ROLES = {
   input.addEventListener("blur", () => setTimeout(close, 120));
   proceed.addEventListener("click", go);
 
+  // Personal QR codes link to ?p=first-last, which fills in that passenger's name
+  (function () {
+    const want = new URLSearchParams(location.search).get("p");
+    if (!want) return;
+    const slug = s => norm(s).replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+    const p = PASSENGERS.find(x => slug(x.name) === slug(want));
+    if (!p) return;
+    pick(p);
+    msg.style.setProperty("color", "#5C7A5E", "important");
+    input.addEventListener("input", () => msg.style.removeProperty("color"), { once: true });
+    msg.textContent = "Welcome aboard, " + p.name.split(/\s+/)[0] + ". Your ticket is ready.";
+  })();
+
   function buildPoster(p) {
     const r = ROLES[p.role];
     const node = $("passTpl").content.firstElementChild.cloneNode(true);
