@@ -355,7 +355,7 @@
    ============================================================ */
 /* seat: each pair shares a row (1A sits with 1B). Seatmates are revealed on the night. */
 const PASSENGERS = [
-  { name: "Faith Nwake", role: "maid-of-honour", seat: "1B" },
+  { name: "Faith Nnwake", role: "maid-of-honour", seat: "1B" },
   { name: "Favour Aibangbee", role: "bridesmaid", seat: "10B" },
   { name: "Given Brown", role: "bridesmaid", seat: "7B" },
   { name: "Sarah Brown", role: "bridesmaid", seat: "10A" },
@@ -440,7 +440,9 @@ const ROLES = {
 
   // Personal QR codes link to ?p=first-last, which fills in that passenger's name
   (function () {
-    const want = new URLSearchParams(location.search).get("p");
+    const ALIASES = { "faith-nwake": "faith-nnwake" };  // codes printed before the spelling change
+    let want = new URLSearchParams(location.search).get("p");
+    if (want && ALIASES[want.toLowerCase()]) want = ALIASES[want.toLowerCase()];
     if (!want) return;
     const slug = s => norm(s).replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
     const p = PASSENGERS.find(x => slug(x.name) === slug(want));
