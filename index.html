@@ -15,10 +15,10 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://thekofoworades.com/og-image.png">
-<meta name="theme-color" content="#1C2620">
+<meta name="theme-color" content="#E8E2D6">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,300;1,9..144,400&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Pinyon+Script&family=Inter:wght@400;500&display=swap" rel="stylesheet">
 <style>
   :root {
     --sage: #5C7A5E;
@@ -1969,6 +1969,260 @@ const WEDDING = {
 })();
 </script>
 <!-- MOTION:END -->
+<!-- STATIONERY:START (classic ivory and gold, matching the save the date; the card writes itself) -->
+<style>
+  :root {
+    --display: "Cormorant Garamond", "Cormorant", Garamond, Georgia, serif;
+    --body: "Cormorant Garamond", "Cormorant", Garamond, Georgia, serif;
+    --script: "Pinyon Script", "Snell Roundhand", cursive;
+    --cream: #FBF8F1; --paper: #EFE9DD; --stone: #E8E2D6;
+    --ink: #1F2A23; --ink-soft: #4A564D;
+    --sage: #6B7F6C; --sage-deep: #24332A; --sage-mist: #E4DED1;
+    --forest: #24332A; --forest-2: #2E3F34;
+    --gold: #A8864F; --gold-soft: #C9AC74; --gold-deep: #8A6B3A;
+  }
+  body { font-size: 1.16rem; line-height: 1.6; color: var(--ink);
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .3 0 0 0 0 .24 0 0 0 .07 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"), var(--cream); }
+  .grain::before, .m-dust { display: none !important; }
+  .label { font-family: var(--display); font-size: .78rem; font-weight: 600; letter-spacing: .38em; }
+  h2, h3, .display { font-weight: 500 !important; letter-spacing: 0 !important; }
+  em { font-style: italic; }
+  .pill { font-family: var(--display); font-size: .82rem; font-weight: 600; letter-spacing: .26em; border-radius: 2px; }
+  .ulink { font-family: var(--display); font-style: italic; font-size: 1.05rem; }
+  input, textarea, select { font-family: "Inter", system-ui, sans-serif; }
+
+  /* Nav: ivory with a gold hairline */
+  nav.top { color: var(--ink); }
+  nav.top a, nav.top .mono { color: var(--ink); }
+  nav.top a { font-family: var(--display); font-size: .74rem; font-weight: 600; letter-spacing: .26em; opacity: .8; }
+  nav.top a:hover { color: var(--gold-deep); }
+  nav.top .mono { font-family: var(--script); font-size: 1.7rem; font-weight: 400; }
+  nav.top .mono i { color: var(--gold); font-family: var(--display); font-size: .7em; }
+  nav.top.solid { background: rgba(251,248,241,.94); border-bottom: 1px solid rgba(168,134,79,.35); }
+
+  /* ---------- Hero: an invitation spread ---------- */
+  .cine { background: radial-gradient(ellipse 70% 60% at 50% 45%, rgba(255,255,255,.6), rgba(255,255,255,0) 70%), var(--stone); color: var(--ink);
+    display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; gap: clamp(24px, 5vw, 80px);
+    padding: calc(96px + env(safe-area-inset-top, 0px)) clamp(36px, 7vw, 120px) 72px; }
+  .cine::after { content: ""; position: absolute; left: 22px; right: 22px; top: calc(76px + env(safe-area-inset-top, 0px)); bottom: 22px; height: auto; z-index: 0; background: none;
+    border: 1px solid var(--gold); box-shadow: inset 0 0 0 5px var(--stone), inset 0 0 0 6px rgba(168,134,79,.5); pointer-events: none; }
+  .cine-photo { position: relative; inset: auto; width: min(100%, 420px); height: auto; aspect-ratio: 3 / 4; justify-self: end; z-index: 1;
+    -webkit-mask-image: none; mask-image: none; border-radius: 999px 999px 4px 4px; transform: none !important;
+    background-position: center 28%; filter: grayscale(1) contrast(1.05) brightness(1.03) sepia(.12);
+    outline: 1px solid var(--gold); outline-offset: 9px; }
+  .cine-photo::after { display: none; }
+  .cine-inner { display: block; padding: 0; text-align: center; z-index: 1; transform: none !important; max-width: 560px; justify-self: start; width: 100%; }
+  .cine .label { color: var(--gold-deep); margin: .9rem 0 .6rem; }
+  .cine h1 { font-family: var(--script); font-weight: 400 !important; font-size: clamp(3.4rem, 6vw, 6.2rem); line-height: 1.25; color: var(--ink); white-space: nowrap; padding: 0 .1em; }
+  .cine h1 em { font-family: var(--display); font-style: italic; color: var(--gold); font-size: .5em; padding: 0 .14em; vertical-align: .22em; }
+  .cine h1 .w-in { transform: none !important; }
+  .cine h1 .w-mask { overflow: visible; }
+  .cine .tagline { font-style: italic; font-size: 1.25rem; color: var(--ink-soft); margin: .2rem 0 0; }
+  .cine .hero-dates { display: grid; grid-template-columns: 1fr 1fr; margin: 1.1rem auto 1.8rem; max-width: 440px; }
+  .cine .hero-dates p { font-family: var(--display); font-size: 1.45rem; font-weight: 500; color: var(--ink); padding: 0 1rem; border-left: 1px solid rgba(168,134,79,.7); }
+  .cine .hero-dates p:first-child { border-left: 0; padding-left: 1rem; }
+  .cine .hero-dates span { font-family: var(--display); font-size: .74rem; font-weight: 600; letter-spacing: .3em; color: var(--gold-deep); }
+  .hero-cta { justify-content: center; }
+  .cine .pill.ghost { color: var(--forest); border-color: var(--forest); }
+  .cine .pill.ghost:hover { background: var(--forest); color: var(--cream); border-color: var(--forest); }
+  .cine .ulink { color: var(--ink); }
+  .cine #countdown { margin-top: 2.2rem; }
+  .cine .countdown-label { color: var(--gold-deep); font-family: var(--display); font-weight: 600; font-size: .72rem; letter-spacing: .32em; }
+  .cine .countdown { justify-content: center; }
+  .cine .countdown strong { color: var(--ink); font-family: var(--display); font-weight: 500; font-size: clamp(2.2rem, 3.2vw, 3rem); }
+  .cine .countdown span { color: var(--ink-soft); font-family: var(--display); font-weight: 600; font-size: .66rem; letter-spacing: .26em; }
+  .cine .countdown-note { color: var(--gold-deep); }
+  .scroll-cue { background: linear-gradient(var(--gold), transparent); }
+  .st-crest { display: block; width: 76px; height: 76px; margin: 0 auto; }
+  .st-orn { display: block; width: 150px; height: 18px; margin: 1.1rem auto 0; }
+  @media (max-width: 860px) {
+    .cine { display: flex; flex-direction: column; align-items: center; padding: calc(92px + env(safe-area-inset-top, 0px)) 28px 64px; gap: 28px; }
+    .cine::after { left: 12px; right: 12px; top: calc(70px + env(safe-area-inset-top, 0px)); bottom: 12px; }
+    .cine-photo { width: min(64vw, 280px); height: auto; justify-self: auto; }
+    .cine-inner { margin: 0; justify-self: auto; }
+    .cine h1 { font-size: clamp(3.2rem, 15vw, 4.6rem); }
+    .cine .hero-dates p { font-size: 1.2rem; padding: 0 .6rem !important; }
+    .cine .hero-dates p:first-child { border-left: 0; }
+    .cine #countdown { text-align: center; }
+    .cine .countdown { justify-content: center; }
+  }
+
+  /* The hero writes itself once the envelope is open */
+  .cine.st-pre .st-crest, .cine.st-pre h1, .cine.st-pre .st-orn { opacity: 0; }
+  .cine.st-play .st-crest .br { stroke-dasharray: 90; stroke-dashoffset: 90; animation: stDraw 1.6s ease-out .1s forwards; }
+  .cine.st-play .st-crest .lv { transform-box: fill-box; transform-origin: 50% 100%; animation: stLeaf .9s cubic-bezier(.3,1.4,.5,1) .8s both; }
+  .cine.st-play .st-crest .lv + .lv { animation-delay: 1s; }
+  .cine.st-play .st-crest text { animation: stFade 1s ease 1.2s both; }
+  .cine.st-play .cine-photo { animation: stOval 1.8s cubic-bezier(.5,0,.2,1) .2s both, stDevelop 3.4s ease-out .3s both; }
+  .cine.st-play h1 { animation: stWrite 2.8s cubic-bezier(.55,.1,.35,1) .9s both; }
+  .cine.st-play .st-orn { animation: stUnfurl 1.3s cubic-bezier(.6,0,.2,1) 2.6s both; }
+  @keyframes stDraw { to { stroke-dashoffset: 0; } }
+  @keyframes stLeaf { from { opacity: 0; transform: scale(.4); } to { opacity: 1; transform: none; } }
+  @keyframes stFade { from { opacity: 0; } to { opacity: 1; } }
+  @keyframes stOval { from { clip-path: inset(50% 50% 50% 50% round 999px); } to { clip-path: inset(-20px -20px -20px -20px round 0); } }
+  @keyframes stDevelop { from { filter: grayscale(1) sepia(.5) brightness(1.6) contrast(.6); } to { filter: grayscale(1) contrast(1.05) brightness(1.03) sepia(.12); } }
+  @keyframes stWrite { from { clip-path: inset(-30% 100% -30% 0); } to { clip-path: inset(-30% -12% -30% -4%); } }
+  @keyframes stUnfurl { from { opacity: 0; clip-path: inset(0 50% 0 50%); } to { opacity: 1; clip-path: inset(0 0 0 0); } }
+
+  /* Section ornaments draw in as they scroll into view */
+  .st-orn.sec { margin: 1.4rem 0 0; }
+  .party .st-orn.sec, #explore .st-orn.sec, footer .st-orn.sec, .film-head .st-orn.sec { margin-left: auto; margin-right: auto; }
+  #explore .st-orn.sec, .film-head .st-orn.sec, .story2 .st-orn.sec { margin-left: 0; }
+  .st-orn.sec path { stroke-dasharray: 80; stroke-dashoffset: 80; transition: stroke-dashoffset 1.8s cubic-bezier(.6,0,.2,1); }
+  .st-orn.sec circle { opacity: 0; transition: opacity .8s ease 1.2s; }
+  .st-orn.sec.in path { stroke-dashoffset: 0; }
+  .st-orn.sec.in circle { opacity: 1; }
+
+  /* Story */
+  #story.story2 { background: transparent; }
+  .story2 .label, #explore .label, .party .label { color: var(--gold-deep); }
+  .story2 h2 { font-size: clamp(2.8rem, 5vw, 4.8rem); }
+  .story2 h2 span { color: var(--gold-deep); font-style: italic; }
+  .story2 .timeline li { font-size: 1.12rem; }
+  .story2 .timeline .yr { font-family: var(--display); font-weight: 600; }
+  .frame { border: 10px solid var(--cream); outline: 1px solid rgba(168,134,79,.55); outline-offset: -5px; box-shadow: 0 2px 3px rgba(60,48,30,.12), 0 30px 50px -26px rgba(60,48,30,.45); }
+
+  /* Filmstrip, now prints on ivory */
+  .film { background: var(--paper); color: var(--ink); }
+  .film-head .label { color: var(--gold-deep); }
+  .film-head h2 { color: var(--ink); font-size: clamp(2.8rem, 5vw, 4.6rem); }
+  .film-head h2 em { color: var(--gold-deep); }
+  .film-head .hint { color: var(--ink-soft); font-family: var(--display); font-weight: 600; }
+  .film-card { background: var(--cream); border: 10px solid var(--cream); outline: 1px solid rgba(168,134,79,.55); outline-offset: -5px; box-shadow: 0 2px 3px rgba(60,48,30,.12), 0 30px 50px -28px rgba(60,48,30,.5); }
+  .film-card figcaption { font-size: 1.1rem; }
+  .film-end p { color: var(--ink); font-style: italic; }
+  .film .pill.ghost { color: var(--forest); border-color: var(--forest); }
+  .film .pill.ghost:hover { background: var(--forest); color: var(--cream); }
+  .film-progress { background: rgba(168,134,79,.25); }
+
+  /* Two celebrations: gold-framed panels */
+  .half { outline: 1px solid rgba(201,172,116,.65); outline-offset: -22px; }
+  .half.lagos .cele-ph::after { background: linear-gradient(0deg, rgba(36,51,42,.94) 0%, rgba(36,51,42,.7) 38%, rgba(36,51,42,.25) 75%, rgba(36,51,42,.4) 100%); }
+  .half.atl .cele-ph::after { background: linear-gradient(0deg, rgba(26,37,30,.95) 0%, rgba(26,37,30,.7) 38%, rgba(26,37,30,.2) 75%, rgba(26,37,30,.45) 100%); }
+  .half .label, .half.atl .label, .cele-top { color: var(--gold-soft); opacity: 1; }
+  .half h3 { font-size: clamp(2.8rem, 4.6vw, 4.6rem); }
+  .half .when2 { font-size: 1.2rem; font-style: italic; }
+  .half .attire { font-size: 1.05rem; }
+  .amp-big { font-family: var(--display); font-style: italic; font-weight: 400; color: var(--gold-soft); }
+  .half .pill.ghost:hover { background: var(--cream); color: var(--forest); }
+
+  /* Bridal party */
+  .party { background: var(--paper); }
+  .party h2 { font-size: clamp(2.8rem, 5vw, 4.8rem); }
+  .moh .nm { font-family: var(--script); font-style: normal; font-weight: 400; font-size: clamp(2.4rem, 4vw, 3.6rem); }
+  .maids li { font-weight: 500; font-size: 1.4rem; }
+  .maids li::before { font-family: var(--display); font-weight: 600; font-size: .8rem; }
+
+  /* Explore tiles: framed like prints */
+  #explore.explore { background: transparent; }
+  #explore h2 { font-size: clamp(2.8rem, 5vw, 4.8rem); }
+  .tile { border-radius: 0; border: 8px solid var(--cream); outline: 1px solid rgba(168,134,79,.55); outline-offset: -4px; box-shadow: 0 2px 3px rgba(60,48,30,.12), 0 24px 40px -24px rgba(60,48,30,.45); }
+  .tile-title { font-family: var(--display); font-weight: 500; font-size: 1.5rem; }
+  .tile-sub { font-family: var(--display); font-style: italic; font-size: 1.02rem; }
+
+  /* Panels, RSVP, footer */
+  .panel { border-radius: 2px; background: var(--cream); }
+  .deep { background: var(--forest); }
+  .rsvp h2 { font-family: var(--display); }
+  .rsvp .btn, .btn { font-family: var(--display); font-weight: 600; letter-spacing: .2em; text-transform: uppercase; border-radius: 2px; }
+  legend { font-family: var(--display); font-weight: 600; letter-spacing: .2em; text-transform: uppercase; color: var(--gold-soft); }
+  footer.close2 { background: radial-gradient(ellipse at 50% 120%, #33463A 0%, var(--forest) 60%); }
+  footer.close2 h2 { font-size: clamp(2.8rem, 5.6vw, 5.4rem); }
+  footer.close2 .note2 { color: #C9CFC4; font-style: italic; font-size: 1.2rem; }
+  .seal2 { border: 0; width: 92px; height: 92px; }
+  .seal2 svg { width: 100%; height: 100%; }
+  .seal2 .br { stroke-dasharray: 90; stroke-dashoffset: 90; transition: stroke-dashoffset 1.8s ease-out; }
+  .seal2 .lv { opacity: 0; transition: opacity .9s ease .9s; }
+  .seal2.in .br { stroke-dashoffset: 0; } .seal2.in .lv { opacity: 1; }
+  .foot-row { font-family: var(--display); font-size: .9rem; }
+
+  /* Envelope intro, in the save the date's colours */
+  #intro { background: radial-gradient(ellipse 80% 60% at 50% 42%, rgba(255,255,255,.55), rgba(255,255,255,0) 70%), var(--stone); }
+  .env-back { background: #1A251E; border-radius: 3px; box-shadow: 0 26px 40px -12px rgba(60,48,30,.45); }
+  .env-card { background: var(--cream); border-radius: 0; }
+  .env-card-inner { border: 1px solid var(--gold); border-radius: 0; color: var(--ink); font-style: italic; font-size: clamp(1.1rem, 3.4vw, 1.4rem); box-shadow: inset 0 0 0 4px var(--cream), inset 0 0 0 5px rgba(168,134,79,.5); }
+  .env-pocket { background: linear-gradient(180deg, #2B3B31, #24332A); border-radius: 0 0 3px 3px; }
+  .env-pocket::after { background: linear-gradient(0deg, #2E3F34, #283830); }
+  .env-flap { background: linear-gradient(180deg, #2F4035, #26352C); filter: drop-shadow(0 3px 4px rgba(0,0,0,.25)); }
+  .env-seal { width: 84px; height: 84px; margin: -42px 0 0 -42px; color: #6E5530; font-family: var(--script); font-size: 1.6rem; text-shadow: 0 1px 0 rgba(255,240,200,.45);
+    background: radial-gradient(circle at 38% 32%, #E4CB92 0%, #C2A062 45%, #8C6C38 100%);
+    box-shadow: 0 3px 6px rgba(0,0,0,.4), inset 0 0 0 7px rgba(110,85,48,.18), inset 0 0 0 9px rgba(255,240,205,.25); }
+  .env-hint { color: var(--ink-soft); font-family: var(--display); font-style: italic; font-size: 1.1rem; }
+  .r-names { font-family: var(--display); font-weight: 500; color: var(--ink); }
+  .r-amp { font-family: var(--display); font-style: italic; color: var(--gold); }
+  .oluwa.lit { color: var(--gold-deep); }
+  .emblem path, .emblem circle, .emblem polygon, .emblem line { stroke: var(--ink); }
+  .emblem .ring-band { stroke: var(--gold); }
+  .emblem .gem { stroke: var(--gold-deep); }
+  .emblem .gem.fill { fill: rgba(201,172,116,.5); }
+  .skip { color: var(--ink-soft); border-color: rgba(74,86,77,.4); font-family: var(--display); font-weight: 600; }
+
+  .st-petals { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 6; }
+  @media (prefers-reduced-motion: reduce) {
+    .cine.st-pre .st-crest, .cine.st-pre h1, .cine.st-pre .st-orn { opacity: 1; }
+    .st-orn.sec path { stroke-dashoffset: 0; } .st-orn.sec circle { opacity: 1; }
+    .seal2 .br { stroke-dashoffset: 0; } .seal2 .lv { opacity: 1; }
+  }
+</style>
+<script>
+(function () {
+  const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+  const crest = (cls) => `<svg class="${cls}" viewBox="0 0 64 64" aria-hidden="true">
+    <g fill="none" stroke="#A8864F" stroke-width=".9" stroke-linecap="round"><path class="br" d="M32 58 C16 56 7 44 7 30 C7 22 10 15 15 10"/><path class="br" d="M32 58 C48 56 57 44 57 30 C57 22 54 15 49 10"/></g>
+    <g fill="#A8864F"><path class="lv" d="M11 44 c-4-1-6-4-6-7 c3 0 6 2 6 7z M8 36 c-4-2-5-5-4-8 c3 1 5 4 4 8z M7 27 c-3-2-4-6-2-8 c2 2 3 5 2 8z M10 19 c-2-3-2-6 0-8 c2 2 2 5 0 8z M17 51 c-4 0-7-2-8-5 c3-1 6 1 8 5z M24 56 c-4 1-7-1-9-3 c3-2 6-1 9 3z"/>
+    <path class="lv" d="M53 44 c4-1 6-4 6-7 c-3 0-6 2-6 7z M56 36 c4-2 5-5 4-8 c-3 1-5 4-4 8z M57 27 c3-2 4-6 2-8 c-2 2-3 5-2 8z M54 19 c2-3 2-6 0-8 c-2 2-2 5 0 8z M47 51 c4 0 7-2 8-5 c-3-1-6 1-8 5z M40 56 c4 1 7-1 9-3 c-3-2-6-1-9 3z"/></g>
+    <text x="32" y="38" text-anchor="middle" font-family="Pinyon Script, cursive" font-size="19" fill="CURRENT">F<tspan font-family="Cormorant Garamond, serif" font-style="italic" font-size="13" fill="#A8864F" dx="1" dy="-1">&amp;</tspan><tspan dx="1" dy="1">I</tspan></text></svg>`;
+  const orn = cls => `<svg class="st-orn ${cls}" viewBox="0 0 160 16" aria-hidden="true"><path d="M2 8 H62 M98 8 H158" fill="none" stroke="#A8864F" stroke-width=".8"/><path d="M62 8 C68 3 74 3 80 8 C86 13 92 13 98 8 M62 8 C68 13 74 13 80 8 C86 3 92 3 98 8" fill="none" stroke="#A8864F" stroke-width=".8"/><circle cx="80" cy="8" r="1.8" fill="#A8864F"/></svg>`;
+
+  // Hero: crest above, ornament under the tagline
+  const hero = $(".cine"), heroText = $(".cine-inner > div");
+  if (hero && heroText) {
+    heroText.insertAdjacentHTML("afterbegin", crest("st-crest").replace("CURRENT", "#1F2A23"));
+    const tag = heroText.querySelector(".tagline");
+    if (tag) tag.insertAdjacentHTML("afterend", orn(""));
+    if (!reduce) {
+      hero.classList.add("st-pre");
+      const play = () => { hero.classList.remove("st-pre"); hero.classList.add("st-play"); };
+      if (document.body.classList.contains("intro-on")) {
+        new MutationObserver((m, o) => { if (!document.body.classList.contains("intro-on")) { o.disconnect(); setTimeout(play, 150); } })
+          .observe(document.body, { attributes: true, attributeFilter: ["class"] });
+      } else play();
+    }
+  }
+
+  // Ornaments under the section headings, and the crest seal in the footer
+  [".story2 h2", ".film-head h2", ".party h2", "#explore h2", "footer.close2 h2"].forEach(s => { const h = $(s); if (h) h.insertAdjacentHTML("afterend", orn("sec")); });
+  const seal = $(".seal2"); if (seal) seal.innerHTML = crest("").replace("CURRENT", "#F8F5EF");
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } }), { threshold: .6 });
+  $$(".st-orn.sec, .seal2").forEach(el => io.observe(el));
+
+  // Petals drifting down the page
+  if (reduce) return;
+  const cv = document.createElement("canvas"); cv.className = "st-petals"; cv.setAttribute("aria-hidden", "true"); document.body.appendChild(cv);
+  const ctx = cv.getContext("2d"), cols = ["#E9C9C2", "#F3DED6", "#D9B98A", "#EFE3D2", "#D7C6DE"];
+  let W, H, P = [], lastY = scrollY;
+  const size = () => { const d = Math.min(devicePixelRatio || 1, 2); W = innerWidth; H = innerHeight; cv.width = W * d; cv.height = H * d; ctx.setTransform(d, 0, 0, d, 0, 0); };
+  size(); addEventListener("resize", size);
+  const make = y => ({ x: Math.random() * W, y: y ?? -20, s: 4 + Math.random() * 6, vy: .25 + Math.random() * .4, sw: Math.random() * 6.28, sp: .006 + Math.random() * .01, r: Math.random() * 6.28, vr: (Math.random() - .5) * .02, c: cols[(Math.random() * cols.length) | 0], a: .35 + Math.random() * .35 });
+  for (let i = 0, n = Math.round(Math.min(18, Math.max(9, W / 80))); i < n; i++) P.push(make(Math.random() * H));
+  (function tick() {
+    const dy = scrollY - lastY; lastY = scrollY;
+    const paused = document.body.classList.contains("intro-on") || document.documentElement.classList.contains("panel-open");
+    ctx.clearRect(0, 0, W, H);
+    if (!paused) for (const p of P) {
+      p.sw += p.sp; p.y += p.vy - dy * .08; p.x += Math.sin(p.sw) * .5 + .12; p.r += p.vr;
+      if (p.y > H + 20) Object.assign(p, make()); if (p.y < -30) Object.assign(p, make(H + 10));
+      ctx.save(); ctx.translate(p.x, p.y); ctx.rotate(p.r); ctx.scale(1, .55 + .45 * Math.sin(p.sw * 1.7));
+      ctx.globalAlpha = p.a; ctx.fillStyle = p.c; ctx.beginPath(); ctx.moveTo(0, -p.s);
+      ctx.bezierCurveTo(p.s * .9, -p.s * .6, p.s * .7, p.s * .7, 0, p.s); ctx.bezierCurveTo(-p.s * .7, p.s * .7, -p.s * .9, -p.s * .6, 0, -p.s); ctx.fill(); ctx.restore();
+    }
+    requestAnimationFrame(tick);
+  })();
+})();
+</script>
+<!-- STATIONERY:END -->
+
 
 </body>
 </html>
