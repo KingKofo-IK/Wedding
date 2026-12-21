@@ -1318,6 +1318,11 @@ const WEDDING = {
       payload[ev.id + "_guests"] = going.map(describe).join("; ");
       if (ev.askAsoEbi) payload[ev.id + "_asoebi"] = yes ? (fd.get(ev.id + "_asoebi") || "") : "";
     });
+    payload.members = members.map(m => {
+      const o = { name: m.rawName, age: m.age, diet: m.diet || "" };
+      WEDDING.events.forEach(ev => { o[ev.id] = fd.get(ev.id + "_attending") === "yes" && [...whoLists[ev.id].querySelectorAll("input:checked")].some(i => i.value === m.key); });
+      return o;
+    });
 
     const btn = document.getElementById("rsvpSubmit");
     btn.disabled = true; btn.textContent = "Sending";
